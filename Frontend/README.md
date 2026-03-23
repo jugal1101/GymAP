@@ -1,16 +1,196 @@
-# React + Vite
+# 🏋️ Gym Management Admin Panel (MERN Stack)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A full-featured **Gym Management System** built using the **MERN stack (MongoDB, Express, React, Node.js)** with **Role-Based Authentication (Admin & Manager)**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+# 🚀 Features
 
-## React Compiler
+## 🔐 Authentication
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- JWT आधारित login system
+- Secure cookies
+- Role-based access (Admin / Manager)
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 👑 Admin Access
+
+- Full system control
+- Manage users (create managers)
+- CRUD operations on:
+  - Members
+  - Trainers
+  - Plans
+  - Payments
+  - Attendance
+
+---
+
+## 🧑‍💼 Manager Access
+
+- Limited control
+- Can:
+  - Add/Edit Members
+  - Add Payments
+  - Mark Attendance
+- Cannot:
+  - Manage plans
+  - Delete critical data
+  - Access user roles
+
+---
+
+# 📊 Modules
+
+## 📈 Dashboard
+
+- Total Members
+- Total Trainers
+- Total Revenue
+- Daily Attendance
+
+---
+
+## 👥 Members
+
+- Add Member
+- View Members
+- Delete Member
+- Assign Plan
+
+---
+
+## 🏋️ Trainers
+
+- Add Trainer
+- View Trainers
+- Delete Trainer
+
+---
+
+## 📦 Plans
+
+- Create Plans (Admin only)
+- Pricing & duration
+
+---
+
+## 💰 Payments
+
+- Add payments
+- Track revenue
+- Member-wise records
+
+---
+
+## 📅 Attendance
+
+- Mark daily attendance
+- Track presence
+
+---
+
+# 🛠️ Tech Stack
+
+## Frontend
+
+- React (Vite)
+- Tailwind CSS
+- Axios
+- React Router
+
+## Backend
+
+- Node.js
+- Express.js
+- MongoDB + Mongoose
+- JWT Authentication
+- Cookie-based auth
+
+---
+
+# 📁 Project Structure
+
+## Backend
+
+backend/
+│── config/
+│── models/
+│── routes/
+│── controllers/
+│── middleware/
+│── server.js
+
+---
+
+## Frontend
+
+src/
+│── api/
+│── components/
+│── pages/
+│── layouts/
+│── routes/
+│── context/
+│── App.jsx
+
+---
+
+# ⚙️ Installation
+
+## 1️⃣ Clone Repository
+
+```bash
+git clone <your-repo-link>
+cd gym-admin-panel
+2️⃣ Backend Setup
+cd backend
+npm install
+
+Create .env file:
+
+PORT=5050
+MONGO_URI=your_mongodb_url
+JWT_SECRET=your_secret
+
+Run server:
+
+npm run dev
+3️⃣ Frontend Setup
+cd frontend
+npm install
+npm run dev
+🔐 Role-Based Access
+Feature	Admin	Manager
+Dashboard	✅	✅
+Members	CRUD	Add/Edit
+Trainers	CRUD	Limited
+Plans	CRUD	View Only
+Payments	CRUD	Add/View
+Attendance	Full	Full
+User Control	✅	❌
+📌 API Endpoints
+Auth
+POST /api/auth/register
+POST /api/auth/login
+GET /api/auth/profile
+Members
+GET /api/members
+POST /api/members
+DELETE /api/members/:id
+Trainers
+GET /api/trainers
+POST /api/trainers
+Plans
+GET /api/plans
+POST /api/plans
+Payments
+GET /api/payments
+POST /api/payments
+Attendance
+GET /api/attendance
+POST /api/attendance
+Dashboard
+GET /api/dashboard
+```
