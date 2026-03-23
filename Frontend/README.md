@@ -207,6 +207,9 @@ GET /api/dashboard
 
 <img width="1469" height="806" alt="Screenshot 2026-03-23 at 10 41 07 PM" src="https://github.com/user-attachments/assets/054992b4-898c-4dee-8f04-c02f5b1850d4" />
 
+<img width="1469" height="806" alt="Screenshot 2026-03-23 at 10 37 14 PM" src="https://github.com/user-attachments/assets/d18e85e5-7cd1-42a7-9813-0108cf7364b8" />
+
+
 
 
 
