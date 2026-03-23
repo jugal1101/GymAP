@@ -194,3 +194,19 @@ POST /api/attendance
 Dashboard
 GET /api/dashboard
 ```
+
+## screenshot
+
+<img width="1469" height="806" alt="Screenshot 2026-03-23 at 10 41 39 PM" src="https://github.com/user-attachments/assets/ba2edeef-b779-4811-b5b6-822524d1a4ce" />
+
+<img width="1469" height="806" alt="Screenshot 2026-03-23 at 10 37 04 PM" src="https://github.com/user-attachments/assets/fde058b0-ed69-41cc-a83d-89782277f941" />
+
+<img width="1469" height="806" alt="Screenshot 2026-03-23 at 10 39 46 PM" src="https://github.com/user-attachments/assets/de3bb9e3-522d-453d-81a7-b83f8d8cd74f" />
+
+<img width="1469" height="806" alt="Screenshot 2026-03-23 at 10 40 24 PM" src="https://github.com/user-attachments/assets/1bf4b9df-b2a3-477a-8d15-a0a55cc8e746" />
+
+<img width="1469" height="806" alt="Screenshot 2026-03-23 at 10 41 07 PM" src="https://github.com/user-attachments/assets/054992b4-898c-4dee-8f04-c02f5b1850d4" />
+
+
+
+
